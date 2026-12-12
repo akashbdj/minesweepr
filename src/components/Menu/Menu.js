@@ -42,7 +42,7 @@ export default class Menu extends Component {
                 <table className="menu">
                     <thead>
                         <tr>
-                            <td>Level</td>
+                            <td>Difficulty</td>
                             <td>Rows</td>
                             <td>Columns</td>
                             <td>Mines</td>
